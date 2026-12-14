@@ -1,0 +1,17 @@
+name: LexariaShop
+version: 1.1
+main: com.lexaria.shop.LexariaShop
+api-version: '1.21'
+depend: [Vault]
+description: Kategorili market GUI sistemi
+
+commands:
+  lshop:
+    description: Market menüsü ve yönetim komutları
+    usage: /lshop [reload|gui]
+    aliases: [market, shop, mağaza, magaza]
+
+permissions:
+  lexariashop.admin:
+    description: Reload ve GUI düzenleme yetkisi
+    default: op

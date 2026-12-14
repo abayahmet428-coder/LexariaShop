@@ -1,0 +1,42 @@
+categories:
+  nether:
+    slot: 11
+    title: "&cNether Totem"
+    icon: NETHERITE_INGOT
+    items:
+      - {material: NETHERITE_INGOT, amount: 1, price: 5000}
+      - {material: NETHERITE_SWORD, amount: 1, price: 7000}
+  end:
+    slot: 12
+    title: "&5End"
+    icon: END_STONE
+    items:
+      - {material: ENDER_PEARL, amount: 16, price: 800}
+      - {material: ELYTRA, amount: 1, price: 10000}
+  gear:
+    slot: 13
+    title: "&6Gear Totem"
+    icon: TOTEM_OF_UNDYING
+    items:
+      - {material: DIAMOND_SWORD, amount: 1, price: 1500}
+      - {material: GOLDEN_APPLE, amount: 8, price: 1200}
+  shard:
+    slot: 14
+    title: "&bShard"
+    icon: PRISMARINE_SHARD
+    items:
+      - {material: PRISMARINE_SHARD, amount: 16, price: 300}
+  set:
+    slot: 15
+    title: "&eSet"
+    icon: DIAMOND_CHESTPLATE
+    items:
+      - {material: DIAMOND_HELMET, amount: 1, price: 2000}
+      - {material: DIAMOND_CHESTPLATE, amount: 1, price: 3000}
+  blocks:
+    slot: 22
+    title: "&aEşya Bloklar"
+    icon: GRASS_BLOCK
+    items:
+      - {material: OAK_LOG, amount: 64, price: 400}
+      - {material: STONE, amount: 64, price: 200}
